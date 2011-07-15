@@ -1,4 +1,3 @@
-
 ## Aspects and criteria for a fitting DSL
   * Abstraction level (precise <--> compact and efficient)
   * Convention over Configuration
