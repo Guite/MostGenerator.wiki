@@ -33,9 +33,11 @@ The define tag starts a template block which can be referenced through a unique 
 The FILE block defines the output file. Everything within this block is being written into the specified file.
 
 With the EXPAND tag a template block can be called to include its output. The following variants exist:
+
   * _≪EXPAND myDef FOR myObject≫_: Calls the template _myDef_ for _myObject_. The _myObject_ object must be an instance of the meta class for which the template was written for.
   * _≪EXPAND myDef≫_: Calls the template _myDef_ for the current object. This is the same as _≪EXPAND myDef FOR this≫_.
   * _≪EXPAND myDef FOREACH myElems≫_: Calls the template _myDef_ for each element of a collection.
+
 A FOREACH block processes all according content for all objects of a given collection, similar to the EXPAND-FOREACH command. Within a FOREACH block every other tag is allowed, for example additional loops.
 
 ## Resources
