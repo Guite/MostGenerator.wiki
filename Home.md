@@ -1,4 +1,4 @@
-Welcome to the ModuleStudio Generator wiki!
+## Welcome to the ModuleStudio Generator wiki!
 
 This project is about generators and transformations for [ModuleStudio](http://modulestudio.de). These parts have been outsourced and are managed here for easy and independent maintenance by the Zikula community. This project includes the complete transformation layers for converting models into other models or into code.
 
