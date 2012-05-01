@@ -13,11 +13,9 @@ This page describes how developers of this project can setup their Eclipse IDE a
   2. Select site: _Indigo - http://download.eclipse.org/releases/indigo_
   3. Select the following features:
     * EGit (git support)
-    * MWE (Modeling Workflow Engine)
+    * MWE2 (Modeling Workflow Engine 2)
     * EMF (Eclipse Modeling Framework)
-    * Xpand
-    * Xtend
-    * XML Editors and Tools (required only for the beautifier)
+    * Xtend 2
   4. Finish
   5. Wait until all components have been downloaded together with their dependencies
   6. Accept the licences to start the actual installation
@@ -40,23 +38,11 @@ This page describes how developers of this project can setup their Eclipse IDE a
   6. Wait until the repository has been cloned
   7. Right click on the cloned repository and select _Import Projects..._
   8. Select _Import Existing Projects_ and expand the _Working Directory_ entry
-  9. Select the _bundles_ subfolder and proceed to the next step
-  10. Select desired projects
-    * If you do not need the beautifier (recommended)
-      - import only _org.zikula.modulestudio.generator_
-    * If you do need the beautifier
-      - import all projects within _bundles_
+  9. Select desired projects: import only _org.zikula.modulestudio.generator_
 
 ### Meta model project
   * Git URI: _ssh://git@github.com/Guite/MostMetamodel.git_
   * Import the _de.guite.modulestudio.metamodel_ bundle from the _metamodel_ subfolder
-
-### If you do not need the beautifier (recommended)
-  * Remove /org.zikula.modulestudio.generator/src/org/zikula/modulestudio/generator/application/ModuleStudioBeautifier.java
-  * Remove /org.zikula.modulestudio.generator/src/org/zikula/modulestudio/generator/output/PhpBeautifier.java
-
-### If you need the beautifier
-  * Import all projects from the _tools/beautifier_ subfolder
 
 ## Generate meta classes from meta model
   1. Navigate to _de.guite.modulestudio.metamodel/model_ in your Eclipse project explorer
@@ -64,7 +50,7 @@ This page describes how developers of this project can setup their Eclipse IDE a
   3. Expand the first tree node, right-click the second one and choose _Generate All_
 
 ## Test run a generator workflow
-  1. In org.zikula.modulestudio.generator/src/workflow/msWorkflow.mwe there is a property called _doValidation_ set to _false_. You should set it to _true_ to ensure that your model gets validated properly. The _false_ setting is only important for releases, as the validation is done inside the editors when working with MOST.
-  2. Configure your model in org.zikula.modulestudio.generator/src/workflow/msManualTesting.mwe
-  3. Start the generator by right-clicking this workflow file and choosing _Run As ... > MWE Workflow_.
+  1. In org.zikula.modulestudio.generator/src/org/zikula/modulestudio/generator/workflow/ there are several workflows for different use cases.
+  2. Configure your model in _msManualTesting.mwe2_ is intended for manual executions.
+  3. Start the generator by right-clicking this workflow file and choosing _Run As ... > MWE2 Workflow_.
 
