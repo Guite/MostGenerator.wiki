@@ -6,9 +6,11 @@ The best practices shown here aim on illustrating several aspects with regard to
 An approach suggested often for MDSD projects is an iterative-incremental and especially agile development process. This process is divided into two threads:
   * domain architecture development
   * application development
+
 Regarding the first one we are splitting work on the tool chain into two parts again:
   * one team from start of the toolchain: dsl design, meta models, validation constraints, tooling
   * one team from end of the toolchain: core/platform development, generator improvements
+
 Bidirectional communication flows between both threads are essential
   * upcoming dsl evolvements and lifecycles
   * reference implementation snippets + required/desired language evolvements
