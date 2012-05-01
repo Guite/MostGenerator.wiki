@@ -1,7 +1,7 @@
 This page describes how developers of this project can setup their Eclipse IDE accordingly.
 
 ## Eclipse distribution
-  1. Go to the [http://eclipse.org/downloads/](Eclipse downloads) page
+  1. Go to the [Eclipse downloads](http://eclipse.org/downloads/) page
   2. Download the latest _Eclipse Indigo 3.7_ package for your platform (**Classic SDK**)
   3. Unpack the archive into your favourite directory
   4. Start the eclipse executable inside this folder
