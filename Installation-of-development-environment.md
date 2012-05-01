@@ -51,6 +51,6 @@ This page describes how developers of this project can setup their Eclipse IDE a
 
 ## Test run a generator workflow
   1. In org.zikula.modulestudio.generator/src/org/zikula/modulestudio/generator/workflow/ there are several workflows for different use cases.
-  2. Configure your model in _msManualTesting.mwe2_ is intended for manual executions.
+  2. The workflow _msManualTesting.mwe2_ is intended for manual executions. Edit this file and let it point to your model file.
   3. Start the generator by right-clicking this workflow file and choosing _Run As ... > MWE2 Workflow_.
 
