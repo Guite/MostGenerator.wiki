@@ -19,6 +19,9 @@ Bidirectional communication flows between both threads are essential
 ### Beauty and understandable code
 Generator code must follow the same coding guidelines and design pattern as usual. It should be understandable for the devs working with it.
 
+### Separating generated and manual code
+The generator uses some kind of [generation gap](http://heikobehrens.net/2009/04/23/generation-gap-pattern/) where empty classes inherit from base classes containing the generated code.
+
 ### Testing generator cartridges with reference models
 All artifacts of the domain achitecture, like code generators, model validation and model transformations must be tested automatically, too. To ensure that the generated code behaves like required we can create unit tests for it. Therefore we have to create reference models using the DSLs concept as example. Ideally each element is named according to the aspect it is representing, in order to reach full coverage of all aspects and variabilities. Within later iterations we could also build new reference models especially for describing cases where bugs have appeared.
 
