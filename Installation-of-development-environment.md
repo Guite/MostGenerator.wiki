@@ -2,15 +2,15 @@ This page describes how developers of this project can setup their Eclipse IDE a
 
 ## Eclipse distribution
   1. Go to the [Eclipse downloads](http://eclipse.org/downloads/) page
-  2. Download the latest _Eclipse Juno 4.3_ package for your platform (**Classic SDK**)
+  2. Download the latest _Eclipse Standard 4.4_ (Luna) package for your platform (**Classic SDK**)
   3. Unpack the archive into your favourite directory
   4. Start the eclipse executable inside this folder
   5. Choose a workspace directory and check _remember this_ to avoid the same question next time
 
 ## Add required features from Eclipse update sites
-### Helios Update site
+### Luna Update site
   1. _Help > Install New Software..._
-  2. Select site: _Kepler - http://download.eclipse.org/releases/kepler_
+  2. Select site: _Luna - http://download.eclipse.org/releases/luna_
   3. Select the following features:
     * EGit (git support)
     * MWE2 (Modeling Workflow Engine 2)
