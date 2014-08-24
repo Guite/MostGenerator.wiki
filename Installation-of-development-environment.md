@@ -41,13 +41,13 @@ This page describes how developers of this project can setup their Eclipse IDE a
   9. Select desired projects: import only _org.zikula.modulestudio.generator_
 
 ### Meta model project
-  * Git URI: _ssh://git@github.com/Guite/MostMetamodel.git_
-  * Import the _de.guite.modulestudio.metamodel_ bundle from the _metamodel_ subfolder
+  * Git URI: _ssh://git@github.com/Guite/MostTextual.git_
+  * Import the _de.guite.modulestudio.mostdsl_ bundle
 
 ## Generate meta classes from meta model
-  1. Navigate to _de.guite.modulestudio.metamodel/model_ in your Eclipse project explorer
-  2. Open the _modulestudio.genmodel_ file
-  3. Expand the first tree node, right-click the second one and choose _Generate All_
+  1. Navigate to _de.guite.modulestudio.mostdsl/src_ in your Eclipse project explorer
+  2. Right-click the _GenerateMetaModel.mwe2_ file and select _Run as -> MWE2 Workflow_
+  3. Right-click the _GenerateMostDsl.mwe2_ file and select _Run as -> MWE2 Workflow_
 
 ## Test run a generator workflow
   1. In org.zikula.modulestudio.generator/src/org/zikula/modulestudio/generator/workflow/ there are several workflows for different use cases.
