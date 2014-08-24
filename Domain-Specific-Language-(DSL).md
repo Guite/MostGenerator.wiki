@@ -1,11 +1,8 @@
 ## Aspects and criteria for a fitting DSL
-  * Abstraction level (precise <--> compact and efficient)
+  * Abstraction level matters (precise <--> compact and efficient)
   * Convention over Configuration
-  * Reusable modules (e.g. a search form for two different object types) on model level
-  * Choose fitting concrete notation (graphical and/or structural and/or textual and/or hybrid)
-    * Possible notations: config params, property files, wizards, feature model configs, excel sheet configs, graph
-    * In practice often hybrid (combinations of several different DSLs to describe a system)
-    * Example: graphical modeling of structure, but only simple config params (e.g. a table with dropdown fields) for assigning permission roles.
+  * Group concerns using viewpoints
+  * Choose adequate concrete notations (textual / graphical / structural / hybrids)
 
 ## Hints
   * Writing some well-defined tests is always useful when it comes to maintaining the DSL variabilities.
