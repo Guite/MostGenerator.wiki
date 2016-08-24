@@ -1,16 +1,16 @@
 This page describes how developers of this project can setup their Eclipse IDE accordingly.
 
 ## Eclipse distribution
-  1. Go to the [Eclipse downloads](http://eclipse.org/downloads/) page
-  2. Download the latest _Eclipse Standard 4.4_ (Luna) package for your platform (**Classic SDK**)
+  1. Go to the [Eclipse downloads](http://www.eclipse.org/downloads/) page
+  2. Download the latest _Eclipse Standard 4.6_ (Neon) package for your platform (**Classic SDK**)
   3. Unpack the archive into your favourite directory
   4. Start the eclipse executable inside this folder
   5. Choose a workspace directory and check _remember this_ to avoid the same question next time
 
 ## Add required features from Eclipse update sites
-### Luna Update site
+### Neon Update site
   1. _Help > Install New Software..._
-  2. Select site: _Luna - http://download.eclipse.org/releases/luna_
+  2. Select site: _Neon - http://download.eclipse.org/releases/neon_
   3. Select the following features:
     * EGit (git support)
     * MWE2 (Modeling Workflow Engine 2)
