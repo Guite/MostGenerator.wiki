@@ -3,7 +3,7 @@ MOST 0.70 is the end of the line for new features and bug fixes for the zk136 ta
 ## Issues with php5.3
 
 ### Short array syntax used for image presets
-Per #942
+Per https://github.com/Guite/MostGenerator/issues/942
 In UploadHandler.php, function performFileUpload(), change
 
     $preset = new \SystemPlugin_Imagine_Preset('{module}_Shrinker', [
