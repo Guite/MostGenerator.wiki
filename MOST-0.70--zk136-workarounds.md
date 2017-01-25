@@ -30,6 +30,7 @@ This is because the generated template is actually saved as /templates/emailnoti
 ### Variable substitution doesn't work in notification templates
 
 The notifications you send will look something like this:
+
     Hello %s,
 
     Your proposal "%s" has been changed.
