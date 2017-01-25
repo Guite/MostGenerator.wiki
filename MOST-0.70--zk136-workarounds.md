@@ -36,8 +36,8 @@ The notifications you send will look something like this:
     Your proposal "%s" has been changed.
     It's new state is: %s
 
-    Link to your proposal: http://localhost/cmsbotanyorg/gsra/proposal/test-notification.html
-    Edit your proposal: http://localhost/cmsbotanyorg/gsra/edit/ot/proposal/id/2/slug/test-notification
+    Link to your proposal: http://localhost/domain/module/entity/test-notification.html
+    Edit your proposal: http://localhost/domain/module/edit/ot/entity/id/2/slug/test-notification
 
     This mail has been sent automatically by %s.
 
