@@ -19,3 +19,10 @@ to
             'height' => $maxHeight,
             'mode' => 'inset'
           ));
+
+## Issues with email notifications in workflows
+### Incorrect file name/path for notification templates
+When you take an action that sends a notification, you will get an error like this one:
+
+    Error! The template [email/notify[entity]Moderator.tpl] is not available in the [modulename] module.
+This is because the generated template is actually saved as /templates/emailnotify[entity]Moderator.tpl ... the "/" between "email" and "notify" is missing.  To fix this, create folder "templates/email" and copy all the notification templates to that folder, then rename the templates by removing "email" from the front of the file name.
