@@ -26,3 +26,24 @@ When you take an action that sends a notification, you will get an error like th
 
     Error! The template [email/notify[entity]Moderator.tpl] is not available in the [modulename] module.
 This is because the generated template is actually saved as /templates/emailnotify[entity]Moderator.tpl ... the "/" between "email" and "notify" is missing.  To fix this, create folder "templates/email" and copy all the notification templates to that folder, then rename the templates by removing "email" from the front of the file name.
+
+### Variable substitution doesn't work in notification templates
+
+The notifications you send will look something like this:
+    Hello %s,
+
+    Your proposal "%s" has been changed.
+    It's new state is: %s
+
+    Link to your proposal: http://localhost/cmsbotanyorg/gsra/proposal/test-notification.html
+    Edit your proposal: http://localhost/cmsbotanyorg/gsra/edit/ot/proposal/id/2/slug/test-notification
+
+    This mail has been sent automatically by %s.
+
+The template passes variables to replace the "%s" placeholders incorrectly.  They need to be numbered, for example "tag1" instead of just "tag".  For example
+
+    {gt text='Hello %s' tag=$recipient.name}
+
+should be 
+
+    {gt text='Hello %s' tag1=$recipient.name}
