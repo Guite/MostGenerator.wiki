@@ -48,3 +48,23 @@ The template passes variables to replace the "%s" placeholders incorrectly.  The
 should be 
 
     {gt text='Hello %s' tag1=$recipient.name}
+
+### Does not select correct moderator groups
+
+If you are sending a notification to moderators or supermoderators, they are always sent to the default (admin) group instead.  The selector searches for groups of an incorrect case and plurality.  For example for entity "evaluation", it searches for "moderationGroupForevaluation" instead of "moderationGroupForEvaluations".
+
+This can be fixed in collectRecipients() by changing
+
+    $moderatorGroupId = $this->getVar('moderationGroupFor' . $objectType), 2);
+            if ($this->recipientType == 'superModerator') {
+                $moderatorGroupId = $this->getVar('superModerationGroupFor' . $objectType, 2);
+            }
+
+to 
+
+    $moderatorGroupId = $this->getVar('moderationGroupFor' . ucfirst($objectType) .'s', 2);
+            if ($this->recipientType == 'superModerator') {
+                $moderatorGroupId = $this->getVar('superModerationGroupFor' . ucfirst($objectType) .'s', 2);
+            }
+
+This presumes that the plural name for the entity simply ends in an "s".  If you have entities that have different plural names, you might need to add some conditions for different entities to be handled individually.
