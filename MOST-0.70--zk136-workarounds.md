@@ -68,3 +68,27 @@ to
             }
 
 This presumes that the plural name for the entity simply ends in an "s".  If you have entities that have different plural names, you might need to add some conditions for different entities to be handled individually.
+
+## Issues with different permissions for different entities
+If you have a module in which you have multiple user groups, and one group is allowed to do some things to some entitites and not to others, the generated code allows too much access.  Discussion here: https://github.com/Guite/MostGenerator/issues/963
+
+### PrepareActionItems in entity base classes
+Look for "// more actions for adding new related items" and change 
+            $authAdmin = SecurityUtil::checkPermission($component, $instance, ACCESS_ADMIN);
+to 
+            $authAdmin = SecurityUtil::checkPermission($component, $instance, ACCESS_ADD);
+or whatever permission level suits you.
+
+There may be more than one related entity referenced in this function; check each for appropriate permission level.
+
+### Display templates restrict to too low access.
+@guite says this depends on the workflow selected, but I haven't tested other workflows.  This issue occurs in Enterprise.
+Look for
+{assign var='permLevel' value='ACCESS_COMMENT'}
+            {if $lct eq 'admin'}
+                {assign var='permLevel' value='ACCESS_ADMIN'}
+            {/if}
+            {checkpermission component='GSRA:Proposal:' instance='`$proposal.id`::' level=$permLevel assign='mayManage'}
+and change the first line to 
+{assign var='permLevel' value='ACCESS_ADD'}
+or whatever level suits you.
