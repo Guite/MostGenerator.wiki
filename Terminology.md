@@ -7,7 +7,7 @@ A workflow controls a comprehensive process consisting of multiple components. A
 ### Transformation
 A transformation is a conversion of a given model into another model (Model-2-Model) or into textual artefacts (Model-2-Text). Almost always abstraction level of the treated software system is being reduced by adding additional information. 
 
-### Catridge
+### Cartridge
 Cartridges are reusable transformation units with regards to reproducable, consistent conversions within a certain context. A cartridge has normally an inner workflow inside. Combining multiple cartridges is called cascaded mdsd. 
 
 ### Template
