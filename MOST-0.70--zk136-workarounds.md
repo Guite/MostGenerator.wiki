@@ -25,6 +25,7 @@ to
 When you take an action that sends a notification, you will get an error like this one:
 
     Error! The template [email/notify[entity]Moderator.tpl] is not available in the [modulename] module.
+
 This is because the generated template is actually saved as /templates/emailnotify[entity]Moderator.tpl ... the "/" between "email" and "notify" is missing.  To fix this, create folder "templates/email" and copy all the notification templates to that folder, then rename the templates by removing "email" from the front of the file name.
 
 ### Variable substitution doesn't work in notification templates
@@ -53,7 +54,7 @@ should be
 
 If you are sending a notification to moderators or supermoderators, they are always sent to the default (admin) group instead.  The selector searches for groups of an incorrect case and plurality.  For example for entity "evaluation", it searches for "moderationGroupForevaluation" instead of "moderationGroupForEvaluations".
 
-This can be fixed in collectRecipients() by changing
+This can be fixed in `collectRecipients()` by changing
 
     $moderatorGroupId = $this->getVar('moderationGroupFor' . $objectType), 2);
             if ($this->recipientType == 'superModerator') {
@@ -74,9 +75,12 @@ If you have a module in which you have multiple user groups, and one group is al
 
 ### PrepareActionItems in entity base classes
 Look for "// more actions for adding new related items" and change 
-            $authAdmin = SecurityUtil::checkPermission($component, $instance, ACCESS_ADMIN);
+
+    $authAdmin = SecurityUtil::checkPermission($component, $instance, ACCESS_ADMIN);
+
 to 
-            $authAdmin = SecurityUtil::checkPermission($component, $instance, ACCESS_ADD);
+    $authAdmin = SecurityUtil::checkPermission($component, $instance, ACCESS_ADD);
+
 or whatever permission level suits you.
 
 There may be more than one related entity referenced in this function; check each for appropriate permission level.
@@ -84,11 +88,11 @@ There may be more than one related entity referenced in this function; check eac
 ### Display templates restrict to too low access.
 @guite says this depends on the workflow selected, but I haven't tested other workflows.  This issue occurs in Enterprise.
 Look for
-{assign var='permLevel' value='ACCESS_COMMENT'}
-            {if $lct eq 'admin'}
-                {assign var='permLevel' value='ACCESS_ADMIN'}
-            {/if}
-            {checkpermission component='GSRA:Proposal:' instance='`$proposal.id`::' level=$permLevel assign='mayManage'}
-and change the first line to 
-{assign var='permLevel' value='ACCESS_ADD'}
-or whatever level suits you.
+
+    {assign var='permLevel' value='ACCESS_COMMENT'}
+    {if $lct eq 'admin'}
+        {assign var='permLevel' value='ACCESS_ADMIN'}
+    {/if}
+    {checkpermission component='GSRA:Proposal:' instance='`$proposal.id`::' level=$permLevel assign='mayManage'}
+
+and change the first line to `{assign var='permLevel' value='ACCESS_ADD'}` or whatever level suits you.
