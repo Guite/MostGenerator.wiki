@@ -12,10 +12,10 @@ This page describes how developers of this project can setup their Eclipse IDE a
   1. _Help > Install New Software..._
   2. Select site: _2018-12 - http://download.eclipse.org/releases/2018-12_
   3. Select the following features:
-    * EGit (git support)
-    * MWE2 (Modeling Workflow Engine 2)
-    * EMF (Eclipse Modeling Framework)
-    * Xtend 2
+     * EGit (git support)
+     * MWE2 (Modeling Workflow Engine 2)
+     * EMF (Eclipse Modeling Framework)
+     * Xtend 2
   4. Finish
   5. Wait until all components have been downloaded together with their dependencies
   6. Accept the licences to start the actual installation
