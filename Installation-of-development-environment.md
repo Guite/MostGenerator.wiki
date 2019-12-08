@@ -2,15 +2,15 @@ This page describes how developers of this project can setup their Eclipse IDE a
 
 ## Eclipse distribution
   1. Go to the [Eclipse downloads](https://www.eclipse.org/downloads/) page
-  2. Download the latest _Eclipse IDE for RCP and RAP Developers_ package for your platform
-  3. Unpack the archive into your favourite directory
+  2. Download the latest _Eclipse IDE_ package for your platform
+  3. Unpack the archive into your favorite directory
   4. Start the eclipse executable inside this folder
   5. Choose a workspace directory and check _remember this_ to avoid the same question next time
 
 ## Add required features from Eclipse update sites
-### Oxygen Update site
+### Eclipse Update site
   1. _Help > Install New Software..._
-  2. Select site: _2018-12 - http://download.eclipse.org/releases/2018-12_
+  2. Select site: _2019-09 - http://download.eclipse.org/releases/2019-09_
   3. Select the following features:
      * EGit (git support)
      * MWE2 (Modeling Workflow Engine 2)
