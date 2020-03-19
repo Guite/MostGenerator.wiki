@@ -10,7 +10,7 @@ This page describes how developers of this project can setup their Eclipse IDE a
 ## Add required features from Eclipse update sites
 ### Eclipse Update site
   1. _Help > Install New Software..._
-  2. Select site: _2019-12 - https://download.eclipse.org/releases/2019-12_
+  2. Select site: _2020-03 - https://download.eclipse.org/releases/2020-03_
   3. Select the following features:
      * EGit (git support)
      * MWE2 (Modeling Workflow Engine 2)
