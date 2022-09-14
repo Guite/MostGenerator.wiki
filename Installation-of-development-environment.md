@@ -10,7 +10,7 @@ This page describes how developers of this project can setup their Eclipse IDE a
 ## Add required features from Eclipse update sites
 ### Eclipse Update site
   1. _Help > Install New Software..._
-  2. Select site: _2022-06 - https://download.eclipse.org/releases/2022-06_
+  2. Select site: _2022-09 - https://download.eclipse.org/releases/2022-09_
   3. Select the following features:
      * EGit (git support)
      * MWE2 (Modeling Workflow Engine 2)
@@ -18,7 +18,7 @@ This page describes how developers of this project can setup their Eclipse IDE a
      * Xtend 2
   4. Finish
   5. Wait until all components have been downloaded together with their dependencies
-  6. Accept the licences to start the actual installation
+  6. Accept the licenses to start the actual installation
   7. A dialog pops up suggesting to restart, answer with _Yes_
 
 ## Checkout project files
