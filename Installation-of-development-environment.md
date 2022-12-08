@@ -24,14 +24,11 @@ This page describes how developers of this project can setup their Eclipse IDE a
 ## Checkout project files
 ### Generator project
   1. Open git perspective _Help > Open Perspective ... > Git Repository Exploring ..._
-  2. If you have write access
-    * Click on the fourth button in the view: _Clone a Git Repository and add the clone to this view_
+  2. If you have write access: click on the fourth button in the view: _Clone a Git Repository and add the clone to this view_
       * URI: _ssh://git@github.com/Guite/MostGenerator.git_
       * Protocol: _ssh_
       * User: _git_, no password
-  2. If you do not have write access
-    * Create a fork
-    * Clone your fork
+  2. If you do not have write access: create a fork and clone it afterwards
   3. Enter user and password in the popup being displayed
   4. Ensure that _master_ is selected and click on _Continue_
   5. Choose a local directory for storing the repository and click on _Finish_
